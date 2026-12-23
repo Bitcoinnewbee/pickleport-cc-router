@@ -1,0 +1,36 @@
+id: pickleport_openai
+display_name:
+  zh: 川行（GPT）
+  zh-Hant: 川行（GPT）
+  en: PicklePort (GPT)
+  ja: PicklePort（GPT）
+description:
+  zh: 通过 OpenAI Responses 接入川行。仅供成年人学习和工作使用。需充值，按量计费。
+  zh-Hant: 透過 OpenAI Responses 接入川行。僅供成年人學習和工作使用。需儲值，按用量計費。
+  en: OpenAI Responses via PicklePort. For adult learners and professionals. Prepaid, usage-based billing.
+  ja: 川行の OpenAI Responses 接続用です。成人の学習・業務向けで、前払いの従量課金制です。
+category: aggregator
+compatibility: untested
+compatibility_notes:
+  zh: 仅限川行 GPT 分组密钥。添加后刷新模型列表，选择该分组中可用的型号。
+  zh-Hant: 僅限川行 GPT 分組金鑰。新增後重新整理模型清單，選擇該分組可用的型號。
+  en: Use a PicklePort GPT group key only. Refresh the model list and select a model available to that key.
+  ja: 川行の GPT グループ専用のキーを使い、モデル一覧を更新して利用可能なモデルを選んでください。
+homepage: https://pickleportapi.com
+docs_url: https://pickleportapi.com/help
+auth:
+  type: openai_responses_api_key
+  header_name: Authorization
+  header_format: bearer
+endpoints:
+  - id: main
+    label: OpenAI Responses
+    base_url: https://pickleportapi.com
+    messages_path: /v1/responses
+default_endpoint: main
+model_discovery:
+  enabled: true
+  url: https://pickleportapi.com/v1/models
+  envelope: openai
+  example_models:
+    - gpt-6.2-sol
