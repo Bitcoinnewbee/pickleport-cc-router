@@ -1,0 +1,18 @@
+{
+  "manifest": 1,
+  "id": "pickleport-openai",
+  "type": "provider",
+  "version": "0.1.0",
+  "name": {
+    "zh": "川行（GPT）",
+    "en": "PicklePort (GPT)"
+  },
+  "description": {
+    "zh": "用川行 GPT 分组密钥接入 OpenAI Responses。仅供成年人学习和工作使用。需充值，按量计费。",
+    "en": "Use a PicklePort GPT group key for OpenAI Responses. For adults using the service for study or work. Prepaid, usage-based billing."
+  },
+  "author": "川行 PicklePort",
+  "homepage": "https://pickleportapi.com",
+  "entry": "provider.yaml",
+  "assets": []
+}
